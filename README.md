@@ -1,6 +1,6 @@
 # Soluzione Esame - 20/01/2026
 
-#### La traccia dell'esame è disponibile al link https://github.com/Programmazione-Avanzata-2025-26/Esame_15-09-2026
+#### La traccia dell'esame è disponibile al link https://github.com/Programmazione-Avanzata-2025-26/Esame_20-01-2026
 
 ---
 > **❗ ATTENZIONE:** 
