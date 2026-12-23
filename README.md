@@ -6,7 +6,7 @@
 ---
 > **❗ ATTENZIONE:** 
 >  Ricordare di effettuare il **fork** del repository principale, quindi clonare su PyCharm il **repository personale** 
-> (https://github.com/my-github-username/Esame_20-01-2026) e non quello principale.
+> (https://github.com/my-github-username/Soluzione_Esame_20-01-2026) e non quello principale.
 
 ---
 **DURATA DELLA PROVA**: 2 h
